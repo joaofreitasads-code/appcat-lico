@@ -1,0 +1,8 @@
+{
+  "name": "Área de Membros — Acervos Católicos 3D",
+  "description": "Área de membros oficial com acervo completo de STL católicos 3D, bônus exclusivos, calculadora de precificação e guias práticos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
