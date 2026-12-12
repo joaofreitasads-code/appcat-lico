@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Loja — Biblioteca da Fé 3D</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0a0c;color:#f6f2ea;font-family:'Plus Jakarta Sans',sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;border-bottom:1px solid rgba(231,183,101,.2)}
+header b{font-family:'Playfair Display',serif;font-size:22px;color:#f6dd9b}
+a.back{color:#e7b765;text-decoration:none;font-weight:600;font-size:14px}
+main{max-width:1100px;margin:0 auto;padding:48px 5vw}
+h1{font-family:'Playfair Display',serif;font-size:clamp(30px,5vw,46px);margin:0 0 8px}
+p.sub{color:#b9b2a3;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.card{background:#141217;border:1px solid rgba(231,183,101,.28);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px;transition:.2s}
+.card:hover{border-color:#e7b765;transform:translateY(-3px);box-shadow:0 14px 36px rgba(0,0,0,.55)}
+.tag{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.08em;color:#0a0a0c;background:#e7b765;border-radius:99px;padding:4px 10px}
+.card h2{margin:0;font-size:20px}.card p{margin:0;color:#b9b2a3;font-size:14px;line-height:1.5}
+.card ul{margin:0;padding-left:18px;color:#d8d1c2;font-size:14px;line-height:1.7}
+.price{margin-top:auto}.price small{display:block;color:#b9b2a3;font-size:13px}.price strong{font-size:28px;color:#f6dd9b}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:800;color:#0a0a0c;background:linear-gradient(135deg,#f6dd9b,#e7b765);padding:14px;border-radius:12px}
+.btn:hover{filter:brightness(1.08)}
+footer{text-align:center;color:#7d7769;font-size:12px;padding:30px}
+</style></head>
+<body>
+<header><b>Biblioteca da Fé 3D · Loja</b><a class="back" href="/">← Voltar à área de membros</a></header>
+<main>
+<h1>Loja de Aplicativos</h1>
+<p class="sub">Ferramentas e métodos para você lucrar com a sua impressora 3D.</p>
+<div class="grid" id="grid"></div>
+</main>
+<footer>Compra segura · Acesso vitalício</footer>
+<script>
+// Para adicionar um novo produto, copie um item desta lista.
+const PRODUCTS=[{
+  tag:"MÉTODO",
+  name:"Método Mercado Livre e Shopee 3D",
+  desc:"O passo a passo completo para vender suas peças impressas em 3D todos os dias no Mercado Livre e na Shopee.",
+  features:["24 videoaulas animadas","Calculadora de preço com taxas das duas plataformas","Gerador de títulos e descrições","60 ideias de produtos para começar","7 dias de garantia"],
+  priceFrom:"12x de R$ 19,78 no cartão",price:"R$ 197 à vista",
+  url:"https://plataforma3-d.vercel.app/metodo-ml-shopee",cta:"Quero este método"
+}];
+document.getElementById('grid').innerHTML=PRODUCTS.map(p=>`<article class="card"><span class="tag">${p.tag}</span><h2>${p.name}</h2><p>${p.desc}</p><ul>${p.features.map(f=>`<li>${f}</li>`).join('')}</ul><div class="price"><small>${p.priceFrom}</small><strong>${p.price}</strong></div><a class="btn" target="_blank" rel="noopener noreferrer" href="${p.url}">${p.cta}</a></article>`).join('');
+</script>
+</body></html>
