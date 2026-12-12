@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dd9b"/><stop offset="1" stop-color="#c8923a"/></linearGradient><radialGradient id="b" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#2a2012"/><stop offset="1" stop-color="#0a0a0c"/></radialGradient></defs>
+<rect width="600" height="600" fill="url(#b)"/>
+<g font-family="Arial Black,Arial,sans-serif" text-anchor="middle">
+<rect x="150" y="90" width="300" height="46" rx="23" fill="url(#g)"/><text x="300" y="121" font-size="20" font-weight="900" fill="#0a0a0c">MÉTODO COMPLETO</text>
+<text x="300" y="250" font-size="62" font-weight="900" fill="#f6f2ea">MERCADO</text><text x="300" y="318" font-size="62" font-weight="900" fill="#f6f2ea">LIVRE + SHOPEE</text>
+<text x="300" y="380" font-size="40" font-weight="900" fill="url(#g)">VENDA PEÇAS 3D</text>
+<rect x="110" y="430" width="380" height="2" fill="#e7b765" opacity=".5"/>
+<text x="300" y="480" font-size="26" fill="#d9d3c9" font-family="Arial,sans-serif">24 videoaulas · Calculadora · Anúncios</text>
+<text x="300" y="530" font-size="30" font-weight="900" fill="#f6dd9b">12x de R$ 19,78</text></g></svg>
