@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-jakarta: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-playfair: "Playfair Display", ui-serif, Georgia, serif;
+}
+
+:root {
+  --gold-lt: #f6dd9b;
+  --gold: #e7b765;
+  --gold-dp: #b98332;
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-jakarta);
+  background-color: #0a0a0c;
+  color: #f6f2ea;
+}
+
+.font-playfair {
+  font-family: var(--font-playfair);
+}
+
+.font-jakarta {
+  font-family: var(--font-jakarta);
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
