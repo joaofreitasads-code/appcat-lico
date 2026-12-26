@@ -3,6 +3,25 @@ import type { SacredModel } from './models';
 // Modelos adicionados a partir do acervo no Drive (gerado por scripts).
 export const DRIVE_MODELS: SacredModel[] = [
   {
+    "id": 440,
+    "title": "Sagrada Família — Busto com Raios",
+    "category": "Santos",
+    "format": "3MF",
+    "downloads": "Novo",
+    "downloadsCount": 0,
+    "href": "/downloads/familia-sagrada-busto-raios.3mf",
+    "typeFilter": "Bustos",
+    "collection": "Sagrada Família",
+    "isNew": true,
+    "printSpec": {
+      "layerHeight": "0.12 - 0.20 mm",
+      "infill": "10% - 15%",
+      "supports": "Recomendado",
+      "material": "PLA / PETG",
+      "estimatedWeightG": 200
+    }
+  },
+  {
     "id": 201,
     "title": "Arcanjo Jegudiel",
     "category": "São Miguel",

@@ -278,10 +278,10 @@ export default function App() {
   const handleCopyLink = useCallback(async (model: SacredModel) => {
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        await navigator.clipboard.writeText(model.href);
+        await navigator.clipboard.writeText(new URL(model.href, window.location.href).href);
       } else {
         const input = document.createElement('input');
-        input.value = model.href;
+        input.value = new URL(model.href, window.location.href).href;
         document.body.appendChild(input);
         input.select();
         document.execCommand('copy');
