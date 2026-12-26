@@ -1884,101 +1884,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     }
   },
   {
-    "id": 309,
-    "title": "Busto Jesus - Sem Base",
-    "category": "Jesus Cristo",
-    "format": "STL",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1GjmTORgdJiPoVWlCLS-QyqHKSxJoJUjs",
-    "typeFilter": "Bustos",
-    "collection": "Jesus Cristo",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
-    "id": 310,
-    "title": "Busto Jesus - Sem Base HD",
-    "category": "Jesus Cristo",
-    "format": "OBJ",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1mbm9t3yZdD-wWoN-j_D4yPpfYFjqJkXf",
-    "typeFilter": "Bustos",
-    "collection": "Jesus Cristo",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
-    "id": 311,
-    "title": "Busto Jesus - STL Files",
-    "category": "Jesus Cristo",
-    "format": "RAR",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1scE86La98OIQM_3hndeLpT-__vpmvXCk",
-    "typeFilter": "Bustos",
-    "collection": "Jesus Cristo",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
-    "id": 312,
-    "title": "Busto Jesus - Com Base HD",
-    "category": "Jesus Cristo",
-    "format": "OBJ",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1_t3agBSg7yZMNung9dB7EBejyR3t7bMB",
-    "typeFilter": "Bustos",
-    "collection": "Jesus Cristo",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
-    "id": 313,
-    "title": "Busto Jesus - Com Base Lowpoly",
-    "category": "Jesus Cristo",
-    "format": "STL",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1Qs1IdJbUC_P-5lgaApslS70XjmgYSyPI",
-    "typeFilter": "Bustos",
-    "collection": "Jesus Cristo",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
     "id": 314,
     "title": "Busto Jesus - Com Base",
     "category": "Jesus Cristo",
@@ -1986,25 +1891,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     "downloads": "Novo",
     "downloadsCount": 0,
     "href": "https://drive.google.com/drive/folders/1KI2MelPEr4Vrjbuvb0rogaYxeXnddesd",
-    "typeFilter": "Bustos",
-    "collection": "Jesus Cristo",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
-    "id": 315,
-    "title": "Busto Jesus - Sem Base Lowpoly",
-    "category": "Jesus Cristo",
-    "format": "STL",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1nIddjER_KHjsiBe-Pwl1D59N64t7xQKX",
     "typeFilter": "Bustos",
     "collection": "Jesus Cristo",
     "isNew": true,
