@@ -1,3 +1,4 @@
+import { DRIVE_MODELS } from './driveModels';
 export type CategoryName =
   | "Início"
   | "Jesus Cristo"
@@ -43,7 +44,7 @@ export interface SacredModel {
 export const DRIVE_MAIN_FOLDER_URL =
   "https://drive.google.com/drive/folders/1PQ5X61ucA9KHJlf4yI2GihMmrfUOg_WL";
 
-export const SACRED_MODELS: SacredModel[] = [
+const BASE_MODELS: SacredModel[] = [
   {
     "id": 103,
     "title": "Mini Católicos de Natal — Menino Jesus no Presépio",
@@ -2344,3 +2345,5 @@ export const SACRED_MODELS: SacredModel[] = [
     }
   }
 ];
+
+export const SACRED_MODELS: SacredModel[] = [...DRIVE_MODELS, ...BASE_MODELS];
