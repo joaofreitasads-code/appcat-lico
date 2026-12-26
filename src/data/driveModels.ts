@@ -516,25 +516,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     }
   },
   {
-    "id": 228,
-    "title": "Santa Rita de Cássia (baixa resolução)",
-    "category": "São Miguel",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/15l12AdKshqFcxPVkTccg63wyXTAJ_OvE",
-    "typeFilter": "Estátuas",
-    "collection": "Guardiões Celestiais",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
     "id": 229,
     "title": "Santa Joana d'Arc",
     "category": "São Miguel",
@@ -618,25 +599,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     "downloads": "Novo",
     "downloadsCount": 0,
     "href": "https://drive.google.com/drive/folders/1MLHyhbDWyA_D5DNTJmjNvpLEjQveGotI",
-    "typeFilter": "Estátuas",
-    "collection": "Guardiões Celestiais",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
-    "id": 234,
-    "title": "Santa Catarina de Sena (sem caveira)",
-    "category": "São Miguel",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1E5nmVymd66J4-GeBN51j3kEQs81O5zfj",
     "typeFilter": "Estátuas",
     "collection": "Guardiões Celestiais",
     "isNew": true,
@@ -972,25 +934,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     }
   },
   {
-    "id": 252,
-    "title": "São Francisco de Assis 2",
-    "category": "São Miguel",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1mIvODI1rFdRxjuBbBdst8Za6H94bVYO1",
-    "typeFilter": "Estátuas",
-    "collection": "Guardiões Celestiais",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
     "id": 253,
     "title": "Santa Cecília",
     "category": "São Miguel",
@@ -1074,25 +1017,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     "downloads": "Novo",
     "downloadsCount": 0,
     "href": "https://drive.google.com/drive/folders/1dyqWWdlUBBnZ_mtiOng6-iNeANs1BxiM",
-    "typeFilter": "Estátuas",
-    "collection": "Guardiões Celestiais",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
-    "id": 258,
-    "title": "Santa Filomena",
-    "category": "São Miguel",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/18zbFsTxZrKfUpzkaidkF8CfwaHfRCooF",
     "typeFilter": "Estátuas",
     "collection": "Guardiões Celestiais",
     "isNew": true,
@@ -1219,25 +1143,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     }
   },
   {
-    "id": 265,
-    "title": "Nossa Senhora de Vailankanni",
-    "category": "São Miguel",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1eFeHWvPucGeVMx1nnHPZVlqvCZ_lDdE7",
-    "typeFilter": "Estátuas",
-    "collection": "Guardiões Celestiais",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
     "id": 266,
     "title": "São Longuinho (Soldado Romano)",
     "category": "São Miguel",
@@ -1283,25 +1188,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     "downloads": "Novo",
     "downloadsCount": 0,
     "href": "https://drive.google.com/drive/folders/1GqZIYu5upSdCgLJz5D9RomY1aXoiik6I",
-    "typeFilter": "Estátuas",
-    "collection": "Guardiões Celestiais",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
-    "id": 269,
-    "title": "Santa Clara de Assis",
-    "category": "São Miguel",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/12Z4baa53vSFduI0t8baV2wZY0fjGqEf5",
     "typeFilter": "Estátuas",
     "collection": "Guardiões Celestiais",
     "isNew": true,
@@ -1789,25 +1675,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     }
   },
   {
-    "id": 295,
-    "title": "Estátua Jesus Cristo 3D",
-    "category": "Jesus Cristo",
-    "format": "STL / OBJ",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1IsJiG81rPWIHOoNv0680fHhX6IFK4RF4",
-    "typeFilter": "Estátuas",
-    "collection": "Jesus Cristo",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
     "id": 296,
     "title": "Sagrado Coração de Jesus",
     "category": "Jesus Cristo",
@@ -1853,44 +1720,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     "downloads": "Novo",
     "downloadsCount": 0,
     "href": "https://drive.google.com/drive/folders/1ktjF_ZBz9yHGmy14dINTGQvp3viZjXZi",
-    "typeFilter": "Bustos",
-    "collection": "Jesus Cristo",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
-    "id": 299,
-    "title": "Busto Jesus Cristo 22 cm",
-    "category": "Jesus Cristo",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/16mpJUDGkVIELsqaFxDsyHx7JD4dUGN9S",
-    "typeFilter": "Bustos",
-    "collection": "Jesus Cristo",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
-    "id": 300,
-    "title": "Busto Santo Cristo 3MF",
-    "category": "Jesus Cristo",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1GutKcabNJABTaKRdwzoT0l3gLOMGNLdd",
     "typeFilter": "Bustos",
     "collection": "Jesus Cristo",
     "isNew": true,
@@ -2587,25 +2416,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     }
   },
   {
-    "id": 337,
-    "title": "The Holy Family",
-    "category": "Santos",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/11BMejwp8iDJwax6aOHnYdZuvboLoQUD1",
-    "typeFilter": "Estátuas",
-    "collection": "Sagrada Família",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
     "id": 338,
     "title": "Família Sagrada",
     "category": "Santos",
@@ -2929,25 +2739,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     }
   },
   {
-    "id": 355,
-    "title": "Nossa Senhora (2)",
-    "category": "Nossa Senhora",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1aNt6oxOZ4yEMtyd20we9JUepE9sW3jtV",
-    "typeFilter": "Estátuas",
-    "collection": "Nossa Senhora",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
     "id": 356,
     "title": "Pia de Água Benta Nossa Senhora",
     "category": "Nossa Senhora",
@@ -3145,25 +2936,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     "downloads": "Novo",
     "downloadsCount": 0,
     "href": "https://drive.google.com/drive/folders/12El2fBwuRjN_MJuQECDtM_EZ8Lo2-8T9",
-    "typeFilter": "Estátuas",
-    "collection": "Nossa Senhora",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
-    "id": 367,
-    "title": "Nossa Senhora da Medalha Milagrosa - Versão 4",
-    "category": "Nossa Senhora",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1IISYEIpmo7gWBZEKxl6uefYvbfUF7-YT",
     "typeFilter": "Estátuas",
     "collection": "Nossa Senhora",
     "isNew": true,
@@ -3423,25 +3195,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     }
   },
   {
-    "id": 381,
-    "title": "Nossa Senhora Aparecida - Versão 4",
-    "category": "Nossa Senhora",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1wWTFNOriQZr9jItoPPdAWPFFilnYg6OJ",
-    "typeFilter": "Estátuas",
-    "collection": "Nossa Senhora",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
     "id": 382,
     "title": "Nossa Senhora Aparecida - Versão 3",
     "category": "Nossa Senhora",
@@ -3449,25 +3202,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     "downloads": "Novo",
     "downloadsCount": 0,
     "href": "https://drive.google.com/drive/folders/14PTZ_BKAHIk2n7EeQ-JWlTeBTM9bFnT9",
-    "typeFilter": "Estátuas",
-    "collection": "Nossa Senhora",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
-    "id": 383,
-    "title": "Nossa Senhora Aparecida - Versão 6",
-    "category": "Nossa Senhora",
-    "format": "STL",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1ZsjiQ57ytw3nd3eG-1vnD3HxS6OEAG8O",
     "typeFilter": "Estátuas",
     "collection": "Nossa Senhora",
     "isNew": true,
@@ -3746,25 +3480,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     }
   },
   {
-    "id": 398,
-    "title": "Maria e o Menino Jesus - Multicolor",
-    "category": "Nossa Senhora",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1TdZ_A4jB_hxG08LcfQAzX6cwkzq_Tz8k",
-    "typeFilter": "Estátuas",
-    "collection": "Nossa Senhora",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
     "id": 399,
     "title": "Maria e o Menino Jesus - Resina",
     "category": "Nossa Senhora",
@@ -3964,25 +3679,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     "href": "https://drive.google.com/drive/folders/1I8mdrKOxEoKLdC8UiUrzB8C_QPkYpseX",
     "typeFilter": "Estátuas",
     "collection": "Nossa Senhora",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
-    "id": 410,
-    "title": "Santa Joana d'Arc (Little Saints)",
-    "category": "Santos",
-    "format": "3MF",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1_3YkTad_HAuioS69RFbVkF7LU7tMDqNC",
-    "typeFilter": "Estátuas",
-    "collection": "Pequenos Católicos",
     "isNew": true,
     "printSpec": {
       "layerHeight": "0.12 - 0.20 mm",
