@@ -2264,25 +2264,6 @@ export const DRIVE_MODELS: SacredModel[] = [
     }
   },
   {
-    "id": 329,
-    "title": "Crucificação de Jesus - Jesus Crucifixion",
-    "category": "Jesus Cristo",
-    "format": "OBJ / FBX / ZIP",
-    "downloads": "Novo",
-    "downloadsCount": 0,
-    "href": "https://drive.google.com/drive/folders/1qP1dy4rw3Cln3i76KUXLWtkeemf2iQBC",
-    "typeFilter": "Estátuas",
-    "collection": "Jesus Cristo",
-    "isNew": true,
-    "printSpec": {
-      "layerHeight": "0.12 - 0.20 mm",
-      "infill": "10% - 15%",
-      "supports": "Recomendado",
-      "material": "PLA / PETG",
-      "estimatedWeightG": 200
-    }
-  },
-  {
     "id": 330,
     "title": "Jesus Cristo Pai Eterno",
     "category": "Jesus Cristo",
