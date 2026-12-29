@@ -13,7 +13,7 @@ interface ModelModalProps {
   onToggleFavorite: (id: number) => void;
   onCopyLink: (model: SacredModel) => void;
   onTrackDownload: (model: SacredModel) => void;
-  onOpenCalculator: (weightG: number, modelTitle: string) => void;
+  onOpenCalculator: (weightG: number | undefined, modelTitle: string) => void;
 }
 
 export const ModelModal: React.FC<ModelModalProps> = ({
@@ -60,14 +60,21 @@ export const ModelModal: React.FC<ModelModalProps> = ({
       >
         <div className="md:col-span-5 aspect-[3/4] md:aspect-auto md:min-h-[420px] bg-[#0c0b0e] relative border-b md:border-b-0 md:border-r border-[rgba(231,183,101,0.18)] overflow-hidden">
           {imageUrl && !imgError ? (
-            <img
-              src={imageUrl}
-              alt={model.title}
-              decoding="async"
-              referrerPolicy="no-referrer"
-              onError={() => setImgError(true)}
-              className="w-full h-full object-cover"
-            />
+            <>
+              <div
+                aria-hidden="true"
+                className="absolute inset-0 bg-center bg-cover blur-xl opacity-60"
+                style={{ backgroundImage: `url("${imageUrl}")` }}
+              />
+              <img
+                src={imageUrl}
+                alt={model.title}
+                decoding="async"
+                referrerPolicy="no-referrer"
+                onError={() => setImgError(true)}
+                className="absolute inset-0 w-full h-full object-contain"
+              />
+            </>
           ) : (
             <SacredArtwork model={model} size="modal" />
           )}
@@ -111,32 +118,34 @@ export const ModelModal: React.FC<ModelModalProps> = ({
               </span>
             </div>
 
-            <div className="mt-5 pt-4 border-t border-[rgba(231,183,101,0.15)]">
-              <div className="flex items-center gap-2 text-xs font-bold text-[#f6dd9b] mb-3">
-                <Layers className="w-4 h-4 text-[#e7b765]" />
-                <span>{t.slicingParams}</span>
+            {model.printSpec && (
+              <div className="mt-5 pt-4 border-t border-[rgba(231,183,101,0.15)]">
+                <div className="flex items-center gap-2 text-xs font-bold text-[#f6dd9b] mb-3">
+                  <Layers className="w-4 h-4 text-[#e7b765]" />
+                  <span>{t.slicingParams}</span>
+                </div>
+                <dl className="grid grid-cols-2 gap-3 text-xs">
+                  <div className="bg-[#0e0e12] border border-[rgba(231,183,101,0.15)] rounded-xl p-3">
+                    <dt className="text-[#a39c92]">{t.layerHeight}</dt>
+                    <dd className="text-[#f6f2ea] font-semibold mt-0.5 tabular-nums">{model.printSpec.layerHeight}</dd>
+                  </div>
+                  <div className="bg-[#0e0e12] border border-[rgba(231,183,101,0.15)] rounded-xl p-3">
+                    <dt className="text-[#a39c92]">{t.infill}</dt>
+                    <dd className="text-[#f6f2ea] font-semibold mt-0.5 tabular-nums">{model.printSpec.infill}</dd>
+                  </div>
+                  <div className="bg-[#0e0e12] border border-[rgba(231,183,101,0.15)] rounded-xl p-3">
+                    <dt className="text-[#a39c92]">{t.supports}</dt>
+                    <dd className="text-[#f6f2ea] font-semibold mt-0.5">{model.printSpec.supports}</dd>
+                  </div>
+                  <div className="bg-[#0e0e12] border border-[rgba(231,183,101,0.15)] rounded-xl p-3">
+                    <dt className="text-[#a39c92]">{t.filamentWeight}</dt>
+                    <dd className="text-[#f6f2ea] font-semibold mt-0.5 tabular-nums">
+                      {model.printSpec.material} ({model.printSpec.estimatedWeightG}g)
+                    </dd>
+                  </div>
+                </dl>
               </div>
-              <dl className="grid grid-cols-2 gap-3 text-xs">
-                <div className="bg-[#0e0e12] border border-[rgba(231,183,101,0.15)] rounded-xl p-3">
-                  <dt className="text-[#a39c92]">{t.layerHeight}</dt>
-                  <dd className="text-[#f6f2ea] font-semibold mt-0.5 tabular-nums">{model.printSpec.layerHeight}</dd>
-                </div>
-                <div className="bg-[#0e0e12] border border-[rgba(231,183,101,0.15)] rounded-xl p-3">
-                  <dt className="text-[#a39c92]">{t.infill}</dt>
-                  <dd className="text-[#f6f2ea] font-semibold mt-0.5 tabular-nums">{model.printSpec.infill}</dd>
-                </div>
-                <div className="bg-[#0e0e12] border border-[rgba(231,183,101,0.15)] rounded-xl p-3">
-                  <dt className="text-[#a39c92]">{t.supports}</dt>
-                  <dd className="text-[#f6f2ea] font-semibold mt-0.5">{model.printSpec.supports}</dd>
-                </div>
-                <div className="bg-[#0e0e12] border border-[rgba(231,183,101,0.15)] rounded-xl p-3">
-                  <dt className="text-[#a39c92]">{t.filamentWeight}</dt>
-                  <dd className="text-[#f6f2ea] font-semibold mt-0.5 tabular-nums">
-                    {model.printSpec.material} ({model.printSpec.estimatedWeightG}g)
-                  </dd>
-                </div>
-              </dl>
-            </div>
+            )}
           </div>
 
           <div className="flex flex-col gap-2.5 pt-4 border-t border-[rgba(231,183,101,0.15)]">
@@ -180,7 +189,7 @@ export const ModelModal: React.FC<ModelModalProps> = ({
               <button
                 type="button"
                 onClick={() => {
-                  onOpenCalculator(model.printSpec.estimatedWeightG, model.title);
+                  onOpenCalculator(model.printSpec?.estimatedWeightG, model.title);
                   onClose();
                 }}
                 className="py-2 px-3 rounded-xl text-xs font-semibold bg-[#1f1c22] border border-[rgba(231,183,101,0.2)] text-[#f6dd9b] hover:border-[#e7b765] flex items-center justify-center gap-1.5 cursor-pointer transition-colors"

@@ -1,3 +1,4 @@
+import { PEN_HOLDERS } from './penHolders';
 import { DRIVE_MODELS } from './driveModels';
 export type CategoryName =
   | "Início"
@@ -38,7 +39,7 @@ export interface SacredModel {
   typeFilter: Exclude<SubFilterType, "Todos">;
   collection: string;
   isNew: boolean;
-  printSpec: PrintSpec;
+  printSpec?: PrintSpec;
 }
 
 export const DRIVE_MAIN_FOLDER_URL =
@@ -2346,4 +2347,4 @@ const BASE_MODELS: SacredModel[] = [
   }
 ];
 
-export const SACRED_MODELS: SacredModel[] = [...DRIVE_MODELS, ...BASE_MODELS];
+export const SACRED_MODELS: SacredModel[] = [...PEN_HOLDERS, ...DRIVE_MODELS, ...BASE_MODELS];
